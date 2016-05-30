@@ -22,4 +22,5 @@ Learn about HTML5 CSS and MYSQL and PHP and Github
 
 Setup the database
 ![Website FTP Manager](http://w42ren.f2s.com/images/MYSQL_Manager.png)
+![FTP to Website](http://w42ren.f2s.com/images/ftp_to_website.png)
 
