@@ -21,6 +21,5 @@ Learn about HTML5 CSS and MYSQL and PHP and Github
 * Created station.php to query a database of radio stations using the ID passed in the query string from the GET method and dynamically create a webpage of information on that website based on the templates developed.  
 
 Setup the database
-![Website FTP Manager](http://w42ren.f2s.com/images/MYSQL_Manager.png)
-![FTP to Website](http://w42ren.f2s.com/images/ftp_to_website.png)
+![Database Structure](https://github.com/w42ren/Internet-Radio/blob/master/database/database_structure.PNG)
 
