@@ -19,3 +19,7 @@ Learn about HTML5 CSS and MYSQL and PHP and Github
 * Created search.html to create a search form to enter either name or keywords to find radio station.
 * Created search.php to query a mysql database of radio stations and create a dynamic webpage with links to pass a ID as a query string to the station information.
 * Created station.php to query a database of radio stations using the ID passed in the query string from the GET method and dynamically create a webpage of information on that website based on the templates developed.  
+
+Setup the database
+![Website FTP Manager](ftp://admin.w42ren.f2s.com@w42ren.f2s.com/images/Website_FTP_Manager.png)
+
