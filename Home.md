@@ -1,10 +1,10 @@
 # Welcome to the Internet-Radio wiki!
 
-The aim of this website is to have a useful internet radio repository where i can store information about my favourite internet radio stations
+The aim of this website is to have a useful internet radio repository where i can store information about my favourite internet radio stations and create links to audio streams. 
 
 
 ## The objectives of this website:
-Have a useful repository of radio statios
+Have a useful repository of radio stations and there audio streams.
 Learn about HTML5 CSS and MYSQL and PHP and Github  
 
 ## Initial Fuctionality:
@@ -12,6 +12,7 @@ Learn about HTML5 CSS and MYSQL and PHP and Github
 * let users to search for a radio station based on keywords
 * To display a list of relevant radio stations based on name and or keywords and show all keywords
 * To allow users to click on the name of the website in the list to access further information
+* To allow users to click on a link to the audio stream
 
 ## Initial implementation: 
 * Created some html templates which will display the radio station information formated with css.
